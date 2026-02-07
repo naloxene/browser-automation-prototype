@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "title": "Example Domain",
+    "description": null,
+    "keywords": null,
+    "author": null,
+    "url": "https://example.com/",
+    "ogImage": null,
+    "ogTitle": null
+  },
+  "tables": [],
+  "lists": {
+    "unordered": [],
+    "ordered": []
+  },
+  "headings": {
+    "h1": [
+      "Example Domain"
+    ],
+    "h2": [],
+    "h3": []
+  },
+  "links": [
+    {
+      "text": "Learn more",
+      "href": "https://iana.org/domains/example"
+    }
+  ],
+  "extractedAt": "2026-02-07T19:03:27.010Z",
+  "url": "https://example.com"
+}
