@@ -9,7 +9,7 @@
 set -euo pipefail
 
 REPO_NAME="browser-automation-prototype"
-GITHUB_USER="p_g1234"  # Update with actual GitHub username
+GITHUB_USER="guirguispierre"
 
 echo "🚀 Setting up GitHub repository..."
 echo ""
