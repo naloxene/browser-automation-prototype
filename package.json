@@ -1,0 +1,12 @@
+{
+  "name": "browser-automation",
+  "version": "1.0.0",
+  "description": "Practical browser automation templates",
+  "type": "module",
+  "scripts": {
+    "install": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
